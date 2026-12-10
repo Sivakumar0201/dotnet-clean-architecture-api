@@ -1,3 +1,4 @@
+using xunit;
 using Moq;
 using WorkItems.Application.Abstractions;
 using WorkItems.Application.Contracts;
