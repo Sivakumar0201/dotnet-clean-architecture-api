@@ -1,5 +1,7 @@
 # .NET Clean Architecture API
 
+[![.NET CI](https://github.com/Sivakumar0201/dotnet-clean-architecture-api/actions/workflows/dotnet-ci.yml/badge.svg)](https://github.com/Sivakumar0201/dotnet-clean-architecture-api/actions/workflows/dotnet-ci.yml)
+
 A portfolio demonstration project for a Work Items Management API, built with ASP.NET Core 10, Entity Framework Core, SQLite, and xUnit.
 
 > This is an original demonstration project. It does not contain proprietary employer or client code.
